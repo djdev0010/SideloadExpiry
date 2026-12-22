@@ -1,14 +1,16 @@
 # Sideload Expiry
 
-Shows when the sideloaded apps on your iPhone or iPad expire.
+A Mac app that shows when the apps you sideloaded on your iPhone or iPad expire.
 
-Requires Xcode, and a device that is paired with this Mac with Developer Mode on.
+## Getting started
 
-    ./build.sh
-    open "build/Sideload Expiry.app"
+1. Install Xcode.
+2. Connect your iPhone to your Mac and tap Trust.
+3. On the iPhone, turn on Developer Mode under Settings > Privacy & Security.
+4. In this folder, run:
 
-- Right-click an app to hide it.
-- Notifications are scheduled from the last scan; reopen the app after refreshing or reinstalling
-  apps so the dates update.
-- Games that run inside LiveContainer are not installed apps, so they share LiveContainer's date.
-- An app shows "Unknown" when no provisioning profile on the device is named after it.
+```bash
+./build.sh && open "build/Sideload Expiry.app"
+```
+
+5. Allow notifications when asked.
